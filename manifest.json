@@ -10,13 +10,13 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "LINK_LOGO_POSTIMAGE_PNG",
+      "src": "https://i.postimg.cc/VkVZ3M9C/Gemini-Generated-Image-02b286de5b267597.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "LINK_LOGO_POSTIMAGE_PNG",
+      "src": "https://i.postimg.cc/VkVZ3M9C/Gemini-Generated-Image-02b286de5b267597.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

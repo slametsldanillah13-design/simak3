@@ -1,0 +1,25 @@
+{
+  "name": "SIMAK 3 - Sistem Manajemen Akademik",
+  "short_name": "SIMAK 3",
+  "description": "Sistem Manajemen Akademik Sekolah - SMP Negeri 3 Satu Atap Selakau Timur",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "LINK_LOGO_POSTIMAGE_PNG",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "LINK_LOGO_POSTIMAGE_PNG",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
